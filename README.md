@@ -1,4 +1,4 @@
-# Hangman
+# Hangman the game 
 
 Hangman game implemented in python. Gives seven chances for the user to guess the word.
 
