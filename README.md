@@ -1,5 +1,5 @@
 # Hangman the game 
-
+Hangman is the game that we all have played in paper and pen , now we are taking it to next step.
 Hangman game implemented in python. Gives seven chances for the user to guess the word.
 
 <img src="/img1.png">
